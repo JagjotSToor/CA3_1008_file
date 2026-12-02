@@ -21,4 +21,4 @@ C solutions for all 16 problems in the assignment workbook. Each solution is a L
 | 15 | 3Sum | Hard |
 | 238 | Product of Array Except Self | Hard |
 
-All source files are included in the solutions folder.
+Full code for all 16 problems is in CA3_Solutions.c.
