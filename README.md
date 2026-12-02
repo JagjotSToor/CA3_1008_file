@@ -1,6 +1,6 @@
-# CA3_1008_file
+# LeetCode Solutions in C
 
-C solutions for the 16 problems in the BCA First Year assignment.
+A collection of 16 C solutions to selected LeetCode problems. Each solution was submitted and accepted on LeetCode.
 
 | # | Problem | Level | Solution | LeetCode |
 |---:|---|---|---|---|
@@ -18,7 +18,7 @@ C solutions for the 16 problems in the BCA First Year assignment.
 | 283 | [Move Zeroes](https://leetcode.com/problems/move-zeroes/) | Medium | [C file](solutions/0283_move_zeroes.c) | Accepted |
 | 125 | [Valid Palindrome](https://leetcode.com/problems/valid-palindrome/) | Medium | [C file](solutions/0125_valid_palindrome.c) | Accepted |
 | 268 | [Missing Number](https://leetcode.com/problems/missing-number/) | Medium | [C file](solutions/0268_missing_number.c) | Accepted |
-| 15 | [3Sum](https://leetcode.com/problems/3sum/) | Hard | [C file](solutions/0015_3sum.c) | Accepted |
-| 238 | [Product of Array Except Self](https://leetcode.com/problems/product-of-array-except-self/) | Hard | [C file](solutions/0238_product_except_self.c) | Accepted |
+| 15 | [3Sum](https://leetcode.com/problems/3sum/) | Medium | [C file](solutions/0015_3sum.c) | Accepted |
+| 238 | [Product of Array Except Self](https://leetcode.com/problems/product-of-array-except-self/) | Medium | [C file](solutions/0238_product_except_self.c) | Accepted |
 
 All 16 solutions were run and accepted in C on LeetCode.
